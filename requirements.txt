@@ -1,0 +1,11 @@
+# Core Testing & Cross-Validation
+torch>=2.0.0
+pytest>=7.0.0
+
+# Visualization & Graphing
+graphviz>=0.20.0
+matplotlib>=3.7.0
+
+# Quality & Formatting
+black>=23.0.0
+flake8>=6.0.0
